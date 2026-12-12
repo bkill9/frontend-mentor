@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  background-color: #0d192b;
+}
+
+main {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 4rem 1.5rem;
+}
+
+img {
+  display: block;
+}
+
+.card {
+  background-color: #14253d;
+  max-width: 21rem;
+  width: 100%;
+  padding: 1.25rem 1.25rem 2rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 20px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.equilibrium-img-container {
+  position: relative;
+}
+
+.equilibrium-img-container img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0, 255, 247, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 10px;
+}
+
+.equilibrium-img-container:hover .overlay {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.text-container h1 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.text-container h1:hover {
+  color: #00fff7;
+  cursor: pointer;
+}
+
+.description {
+  font-weight: 300;
+  color: #8bacda;
+  margin-bottom: 1rem;
+}
+
+.info-flexbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #2f415b;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.eth-flexbox,
+.time-flexbox {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.eth-flexbox p {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #00fff7;
+}
+
+.time-flexbox p {
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: #8bacda;
+}
+
+.creator-flexbox {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.creator-flexbox img {
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+  width: 2.063rem;
+  height: auto;
+}
+
+.creator-flexbox p {
+  font-size: 0.875rem;
+  color: #8bacda;
+}
+
+.bold-text {
+  font-weight: 300;
+  color: #ffffff;
+}
+
+.bold-text:hover {
+  color: #00fff7;
+  cursor: pointer;
+}
